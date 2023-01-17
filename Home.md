@@ -30,6 +30,7 @@ We have collected phantoms data and tested conversion for the following PET scan
 Data have been successfully converted in labs that created PET2BIDS: 
 - NRU
 - NIMH  
+
 Other sites that used and converted data with PET2BIDS  
 - Martinos centre MGH, USA
 - Georgia tech, USA
