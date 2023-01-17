@@ -37,7 +37,7 @@ Other sites that used and converted data with PET2BIDS
 - Karolinska Institute, Sweden
 - KCL, UK (Alessio Giacomel)
 - Johannes Gutenberg University of Mainz, Germany
-- Amsterdam, Netherdlands
+- Amsterdam, Netherlands
 - Standford, USA
 - Liege, Belgium
 - Medicine University of Vienna, Austria (Matej Murgaš @murgysc) 
