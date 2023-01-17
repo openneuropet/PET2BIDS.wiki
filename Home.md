@@ -31,15 +31,16 @@ Data have been successfully converted in labs that created PET2BIDS:
 - NRU
 - NIMH  
 Other sites that used and converted data with PET2BIDS  
-- Martinos centre MGH
-- Georgia tech
-- Karolinska Institute
-- KCL
-- Mainz
-- Amsterdam
-- Standford
-- Liege
+- Martinos centre MGH, USA
+- Georgia tech, USA
+- Karolinska Institute, Sweden
+- KCL, UK (Alessio Giacomel)
+- Johannes Gutenberg University of Mainz, Germany
+- Amsterdam, Netherdlands
+- Standford, USA
+- Liege, Belgium
 - Medicine University of Vienna, Austria (Matej Murgaš @murgysc) 
+- Imagong Cener, Tumingen (Yifan Mayr)
 
 
 
