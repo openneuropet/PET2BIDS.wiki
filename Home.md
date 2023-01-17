@@ -25,7 +25,7 @@ We have collected phantoms data and tested conversion for the following PET scan
 -
 
 
-### Partner sites
+### Testing sites
 
 Data have been successfully converted in labs that created PET2BIDS: 
 - NRU
