@@ -41,7 +41,7 @@ Other sites that used and converted data with PET2BIDS
 - Standford, USA
 - Liege, Belgium
 - Medicine University of Vienna, Austria (Matej Murgaš @murgysc) 
-- Imagong Cener, Tumingen (Yifan Mayr)
+- Imaging Center, Tumingen (Yifan Mayr)
 
 
 
