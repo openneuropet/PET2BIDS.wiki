@@ -17,13 +17,14 @@ For data that use [ECAT format](http://www.turkupetcentre.net/petanalysis/format
 #### phantom data
 
 We have collected phantoms data and tested conversion for the following PET scanners:
--
--
--
--
--
--
-
+- GE Advance
+- GE Discovery
+- GE Signa
+- Philips Gemini
+- Philips Ingenuity
+- Philips Vereos
+- Siemens Biograph
+- Siemens HRRT
 
 ### Testing sites
 
