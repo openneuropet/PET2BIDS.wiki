@@ -28,19 +28,18 @@ We have collected phantoms data and tested conversion for the following PET scan
 
 ### Testing sites
 
-Data have been successfully converted in labs that created PET2BIDS: 
-- NRU
-- NIMH  
+Data have been successfully converted in the labs that created PET2BIDS: 
+- [Neurobiology Research Unit](https://nru.dk/), Copenhagen, Denmark
+- [NIMH, PET Neuroimaging Sciences](https://www.nimh.nih.gov/research/research-conducted-at-nimh/research-areas/clinics-and-labs/mib/spns), USA
 
 Other sites that used and converted data with PET2BIDS  
-- Martinos centre MGH, USA
-- Georgia tech, USA
-- Karolinska Institute, Sweden
-- KCL, UK (Alessio Giacomel)
-- Johannes Gutenberg University of Mainz, Germany
-- Amsterdam, Netherlands
-- Standford, USA
-- Liege, Belgium
+- Martinos centre MGH, USA (Paul Wighton, @pwighton)
+- Georgia tech, Center for Translational Research in Neuroimaging and Data Science, USA (Cyrus Eierud, @DrCyPhi)
+- Karolinska Institute, Sweden (Granville Matheson, @mathesong)
+- King's College London, Molecular Neuroimaging research group, UK (Alessio Giacomel, @alegiac95)
+- Johannes Gutenberg University of Mainz, Germany (Gabriel Gonzalez-Escamilla, @GGonEsc)
+- Amsterdam UMC, Netherlands (Maqsood Yaqub)
+- Liege, Belgium (Arianna Sala)
 - Medicine University of Vienna, Austria (Matej Murgaš @murgysc) 
 - Imaging Center, Tumingen (Yifan Mayr)
 
